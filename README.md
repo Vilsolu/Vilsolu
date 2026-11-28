@@ -30,7 +30,7 @@
 
 <p align="center">☆﹔ ໋✨ *ੈ✩‧₊˚ / Friend requests ignored unless we've hung out a lot, roleplayed or know each other on other platforms <img width="20" height="20" alt="900d9e0c" src="https://github.com/user-attachments/assets/5702ab11-296c-4d0c-8710-cb74400b52d5" /> ഒ·˚</p>
 
-<p align="center">⯏ <img width="20" height="20" alt="star43" src="https://github.com/user-attachments/assets/6bcf5769-92c8-4e83-a800-45e8701f44a2" /> 𝚄𝚗𝚕𝚎𝚜𝚜 stated otherwise 𝚒𝚗 𝚗𝚊𝚖𝚎, 𝚎𝚟𝚎𝚛𝚢𝚝𝚑𝚒𝚗𝚐 𝚋𝚎𝚕𝚘𝚠 𝚊𝚙𝚙𝚕𝚒𝚎𝚜 𝚝𝚘 all 𝚜𝚔𝚒𝚗𝚜! ˚✶ <img width="16" height="16" alt="star74" src="https://github.com/user-attachments/assets/8e050a97-ca3d-49d3-b140-d6d74a053921" /></p>
+<p align="center"> <img width="20" height="20" alt="star43" src="https://github.com/user-attachments/assets/6bcf5769-92c8-4e83-a800-45e8701f44a2" />⯏ 𝚄𝚗𝚕𝚎𝚜𝚜 stated otherwise 𝚒𝚗 𝚗𝚊𝚖𝚎, 𝚎𝚟𝚎𝚛𝚢𝚝𝚑𝚒𝚗𝚐 𝚋𝚎𝚕𝚘𝚠 𝚊𝚙𝚙𝚕𝚒𝚎𝚜 𝚝𝚘 all 𝚜𝚔𝚒𝚗𝚜! ˚✶ <img width="16" height="16" alt="star74" src="https://github.com/user-attachments/assets/8e050a97-ca3d-49d3-b140-d6d74a053921" /></p>
 
 <p align="center">: ⟣ Cuddles + hiding are always welcomed and encouraged, just don't cover anyone else with me</p>
 
