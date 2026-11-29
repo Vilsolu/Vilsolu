@@ -74,7 +74,8 @@
 
 <p align="center">─   ໋ :bubbles:⊹ List of skins (also in strawpage ⮥ ) ⁺ ☆﹔𝙽/𝙰 (𝚜𝚘𝚘𝚗)</p>
 
-<p align="center">─   ໋ <img width="26" height="21" alt="IMG_6206" src="https://github.com/user-attachments/assets/3a7958c4-c2f7-4bdf-8684-880c09f02673" /> ⊹ Discord ⁺ ☆﹔ 𝚟𝚒𝚕𝚜𝚘𝚕𝚞</p>
+<p align="center">─   ໋ <img width="26" height="21" alt="IMG_6206" src="https://github.com/user-attachments/assets/3a7958c4-c2f7-4bdf-8684-880c09f02673" /> ⊹ Discord ⁺ ☆﹔<a href=https://discord.com/users/1050423566895697921>𝚟𝚒𝚕𝚜𝚘𝚕𝚞</a>
+</p>
 
 <p align="center">⁺ 　﹒　 𔓕 ﹒　　⁺ 　﹒ ⋆ 　⊹  ﹒ 　⁺ 　﹒　
 
