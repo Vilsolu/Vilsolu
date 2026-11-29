@@ -26,25 +26,29 @@
 
 **<p align="center">𓄹 ıllı 𓈒   ໋✨◝ ＤＮＩ ៶៸ Basic criteria for now, will list specifics in the future</p>**
 
+<p align="center">+ WILL ignore/hide/block if I really don't like you for any reason</p>
+
 **<p align="center">𓄹 ıllı 𓈒   ໋ :droplet: ◝ 𝖡efore interacting ៶៸ EXPECT SLOW RESPONSES</p>**
 
 <p align="center">☆﹔ ໋✨ *ੈ✩‧₊˚ / Friend requests ignored unless we've hung out a lot, roleplayed or know each other on other platforms <img width="20" height="20" alt="900d9e0c" src="https://github.com/user-attachments/assets/5702ab11-296c-4d0c-8710-cb74400b52d5" /> ഒ·˚</p>
 
+<p align="center"> .⁺　˖　.　 ·　⋆　. ⁺　·　☾　⋆　　. ⁺　　˖ .　 </p>
+
 <p align="center"> <img width="20" height="20" alt="star43" src="https://github.com/user-attachments/assets/6bcf5769-92c8-4e83-a800-45e8701f44a2" /> ⯏ 𝚄𝚗𝚕𝚎𝚜𝚜 stated otherwise 𝚒𝚗 𝚗𝚊𝚖𝚎, 𝚎𝚟𝚎𝚛𝚢𝚝𝚑𝚒𝚗𝚐 𝚋𝚎𝚕𝚘𝚠 𝚊𝚙𝚙𝚕𝚒𝚎𝚜 𝚝𝚘 all 𝚜𝚔𝚒𝚗𝚜! ˚✶ <img width="16" height="16" alt="star74" src="https://github.com/user-attachments/assets/8e050a97-ca3d-49d3-b140-d6d74a053921" /></p>
 
-<p align="center">: ⟣ Cuddles + hiding are always welcomed and encouraged, just don't cover anyone else with me</p>
+: ⟣ 💙 Cuddles + hiding are always welcomed and encouraged, just don't cover anyone else with me
 
-<p align="center">: ⟣ ALWAYS whisper to interact, all messages WILL be seen there. May be off-tab but will try to respond as soon as i can（・□・；）</p>
+: ⟣ <img width="20" height="20" alt="9efc8b3c" src="https://github.com/user-attachments/assets/d765087f-8ec6-4a05-b66e-82ae024ca590" /> ALWAYS whisper to interact, all messages will be seen there. Might be off-tab but will try to respond as soon as i can（・□・；）
 
-<p align="center">: ⟣ References to canon in cosplays are okay!</p>
+: ⟣ References to canon in cosplays are okay!
 
-<p align="center">+ I'm probably not gonna be in character unless you initiate by adding /rp or /inchar to your message though </p>
++ I'm probably not gonna be in character unless you initiate by adding /inchar or /rp to your message though
 
-: ⟣ Lovee to roleplay, responses will be slow however, apologies.. I sometimes talk really formally/fancy so tell me to tone it down（ ノ_<。）
+: ⟣ Lovee to roleplay, responses will be slow however, apologies.. I sometimes talk really fancy so tell me to tone it down（ ノ_<。）
 
-<p align="center">: ⟣ Ships regarding skins can interact, just don't be weird about it</p>
+: ⟣ <img width="20" height="20" alt="tumblr_dc2403589d1bcac9392cadcdb545209c_43d4ae22_75" src="https://github.com/user-attachments/assets/f70d7fa7-235b-40a5-80bf-5a85ec8c6590" /> Ships with my skins can interact, just don't be weird about it
 
-<p align="center">+ Other than prohips, doesn't matter what ship either! (◍•ᴗ•◍) </p>
++ Other than prohips, doesn't matter what ship either! (◍•ᴗ•◍)
 
 <p align="center"> ·̩̩̥͙＊*•̩̩͙✩•̩̩͙*˚˚*•̩̩͙✩•̩̩͙*˚＊·̩̩̥͙ [ ‪ଘ( ੭⁰̷̴͈ ᵕ ˘͈)੭* ✩ ] ·̩̩̥͙＊*•̩̩͙✩•̩̩͙*˚˚*•̩̩͙✩•̩̩͙*˚＊·̩̩̥͙</p>
 
@@ -62,7 +66,7 @@
 ⠀
 <p align="center">⋆ ⎙ 𝅄  <img width="20" height="20" alt="IMG_6156" src="https://github.com/user-attachments/assets/8d9b3e47-864c-4f8d-aed9-c41eba40990b" /> ⊹ EXTRA ៶៸ ’ ⁺ ％ ⭐️﹒</p>
 
-<p align="center">          ࣪ ˖     ⊹  :bubbles:  ⁺    𝅄   :jellyfish:     ໋  :crescent_moon:   𔓕 ⊹</p>
+<p align="center"> ࣪ ˖     ⊹  :bubbles:  ⁺    𝅄   :jellyfish:     ໋  :crescent_moon:   𔓕 ⊹</p>
 
 <p align="center">     ␥𝅄 <img width="20" height="20" alt="37ffb81e" src="https://github.com/user-attachments/assets/e3946cac-f714-42b8-bbe4-f109de607ad8" />◜ ➶-͙˚ ༘✶ +  ⊹ ៶ Tone-tag user | Sometimes Non-verbal ៸   ໋I :droplet: ⤸</p>
 
