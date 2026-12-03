@@ -4,6 +4,8 @@
 <a href="https://x.com/_fineena/status/1980174421202710705?a=hR7uElk8dPXw_stI5r4&s=20"><img width="350" height="350" alt="New_board" src="https://github.com/user-attachments/assets/fa56bd5a-5ef5-41b9-ab9b-4f02802a2dbb" /></a>
 </p>
 
+<p align="center">^ Click for og art!! ^</p>
+
 <p align="center">𑣲𝄞 ┕━━━━━ ☽【 ✧  ★  ✧ 】☾ ━━━━━┙ ഒ·˚</p>
 
 <p align="center">" 𝙷𝚘𝚠 𝚍𝚊𝚛𝚔 𝚝𝚑𝚎 𝚜𝚎𝚊, 𝚑𝚘𝚠 𝚌𝚕𝚘𝚜𝚎 𝚝𝚑𝚎 𝚜𝚝𝚊𝚛𝚜. "</p>
