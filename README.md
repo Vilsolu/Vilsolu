@@ -28,11 +28,11 @@
 
 <p align="center">     ⁺ 　﹒　 ☆ ﹒　　⁺ 　﹒ ⋆ 　 ﹒ 　⁺ 　﹒　</p>
 
-**<p align="center">𓄹 ıllı 𓈒   ໋✨◝ ＤＮＩ ៶៸ Basic criteria for now, will list specifics in the future</p>**
+**<p align="center">𓄹 ıllı 𓈒   ໋✨◝ ＤＮＩ ៶៸ : Basic criteria for now, will list specifics in the future</p>**
 
-<p align="center">+ WILL ignore/hide/block if I really don't like you for any reason</p>
+<p align="center">+ WILL ignore/hide/block if i really don't like you for any reason</p>
 
-**<p align="center">𓄹 ıllı 𓈒   ໋ :droplet: ◝ 𝖡efore interacting ៶៸ EXPECT SLOW RESPONSES</p>**
+**<p align="center">𓄹 ıllı 𓈒   ໋ :droplet: ◝ 𝖡efore interacting ៶៸ : EXPECT SLOW RESPONSES</p>**
 
 <p align="center">☆﹔ ໋✨ *ੈ✩‧₊˚ / Friend requests ignored unless we've hung out a lot, roleplayed or know each other on other platforms <img width="20" height="20" alt="900d9e0c" src="https://github.com/user-attachments/assets/5702ab11-296c-4d0c-8710-cb74400b52d5" /> ഒ·˚</p>
 
